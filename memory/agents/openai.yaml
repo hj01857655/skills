@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory"
+  short_description: "Use Memory MCP and mcp__memory__ tools for durable cross-session memory."
+  default_prompt: "Use Memory MCP to search, read, write, update, or delete durable knowledge graph memory when the user asks to remember, forget, or retrieve saved context."
